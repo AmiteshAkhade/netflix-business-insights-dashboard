@@ -146,7 +146,7 @@ st.divider()
 # ==========================================
 
 # Load cleaned Netflix dataset
-df = pd.read_csv("netflix_cleaned.csv")
+df = pd.read_csv("Netflix_Cleaned.csv")
 
 
 # Convert date_added into datetime format
@@ -481,7 +481,7 @@ with tab_ml:
     st.subheader("🤖 Machine Learning Model Performance")
 
     # Load model comparison results
-    model_df = pd.read_csv("netflix_classification_model_comparison.csv")
+    model_df = pd.read_csv("netflix_netflix_netflix_classification_model_comparison.csv")
 
     # Sort models by accuracy
     model_df = model_df.sort_values(
